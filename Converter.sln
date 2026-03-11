@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Converter", "Converter.csproj", "{29742764-E555-4097-8C71-DE3FD34D0BF6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Test1", "..\Test1\Test1.csproj", "{59FEA20D-6110-4B3F-8967-6795ADB750DC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{29742764-E555-4097-8C71-DE3FD34D0BF6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29742764-E555-4097-8C71-DE3FD34D0BF6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29742764-E555-4097-8C71-DE3FD34D0BF6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29742764-E555-4097-8C71-DE3FD34D0BF6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{59FEA20D-6110-4B3F-8967-6795ADB750DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59FEA20D-6110-4B3F-8967-6795ADB750DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59FEA20D-6110-4B3F-8967-6795ADB750DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59FEA20D-6110-4B3F-8967-6795ADB750DC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5EA7AC6B-9D7D-49A6-BE2D-134393D0D3D5}
+	EndGlobalSection
+EndGlobal

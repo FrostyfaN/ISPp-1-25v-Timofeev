@@ -1,0 +1,11 @@
+D:\Desktop\ИСПп-1-25в\Converter\bin\Debug\net8.0\Converter.deps.json
+D:\Desktop\ИСПп-1-25в\Converter\bin\Debug\net8.0\Converter.dll
+D:\Desktop\ИСПп-1-25в\Converter\bin\Debug\net8.0\Converter.pdb
+D:\Desktop\ИСПп-1-25в\Converter\obj\Debug\net8.0\Converter.GeneratedMSBuildEditorConfig.editorconfig
+D:\Desktop\ИСПп-1-25в\Converter\obj\Debug\net8.0\Converter.AssemblyInfoInputs.cache
+D:\Desktop\ИСПп-1-25в\Converter\obj\Debug\net8.0\Converter.AssemblyInfo.cs
+D:\Desktop\ИСПп-1-25в\Converter\obj\Debug\net8.0\Converter.csproj.CoreCompileInputs.cache
+D:\Desktop\ИСПп-1-25в\Converter\obj\Debug\net8.0\Converter.dll
+D:\Desktop\ИСПп-1-25в\Converter\obj\Debug\net8.0\refint\Converter.dll
+D:\Desktop\ИСПп-1-25в\Converter\obj\Debug\net8.0\Converter.pdb
+D:\Desktop\ИСПп-1-25в\Converter\obj\Debug\net8.0\ref\Converter.dll
